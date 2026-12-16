@@ -1,18 +1,19 @@
 # Hi, I'm Hafiz Mohiddin Mohammed 👋
 
-**Aspiring AI Engineer** · Irving, Texas · Open to remote & onsite roles
+### DevSecOps Application Security Engineer
+Application security, vulnerability triage, and secure SDLC — building on a QA automation background and an MS in Computer Science (Texas A&M University–Kingsville).
 
-- 🔭 **Currently building:** LLM-powered apps, RAG pipelines, and AI agents (Python, LangChain, OpenAI/Anthropic APIs)
-- 🧪 **Background:** 1 year as QA Automation Engineer @ Cognizant · MS in Computer Science, Texas A&M University–Kingsville (2024)
-- 🌱 **Learning now:** RAG architectures, agentic workflows (LangGraph), vector databases, LLM evaluation
-- 💡 **What I bring:** an automation tester's eye for reliability, applied to AI systems — I don't just build demos, I think about how they behave in production
+- 📍 Irving, Texas
+- 🛡️ Currently focused on: OWASP Top 10 · Burp Suite · SAST/SCA triage with Snyk · ServiceNow/Jira remediation workflows
+- 🧪 Background: 1 year as a QA Automation Engineer at Cognizant · MS in Computer Science, Texas A&M University–Kingsville (2024)
+- 🔍 What I bring: an automation tester's eye for reliability, applied to finding and fixing security issues before they reach production
 
-### 🛠️ Tech I'm working with
-`Python` `LangChain` `LangGraph` `LlamaIndex` `OpenAI API` `Anthropic API` `FAISS` `Chroma` `FastAPI` `Docker` `SQL` `UiPath (RPA)`
+## 🛠️ Tech I'm working with
+`Python` `Snyk` `Burp Suite` `ServiceNow` `Jira` `Docker` `GitHub Actions` `SQL`
 
-### 📌 Featured projects
-- **[datacapturing](https://github.com/hafiz831/datacapturing)** — parallel web + desktop data-capture automation (UiPath)
+## 📌 Projects
+- **[datacapturing](https://github.com/hafiz831/datacapturing)** — parallels web + desktop data-capture automation (UiPath)
 - **[Clothingconsultant](https://github.com/hafiz831/Clothingconsultant)** — automation workflow for a clothing-consultant use case (UiPath)
 - **[UiPath_UniversityGradeReport](https://github.com/hafiz831/UiPath_UniversityGradeReport)** — scrapes university grade data and emails a report (UiPath)
 
-*This profile is under active construction — new AI projects landing regularly. Check the commit graph.* 📈
+*Currently building DevSecOps/AppSec skills in the open — lab write-ups landing here as I go.*
